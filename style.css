@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box ;
+    font-family: "Helvetica Neue", "Helvetica", "Arial", sans-serif;;
+}
+header{
+    background-color: #1D1D1F;
+    height: 40px;
+    justify-content: center;
+    top: 0;
+    position: sticky;
+    
+    
+}
+.container{
+    max-width: 1920px;
+    margin: 0 auto;
+}
+ul{
+    display: flex;
+    color:#C9C6C6;
+    list-style: none;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    padding-top: 8px;
+    font-size: 12px;
+    
+}
+#apple-logo{
+    height: 20px;
+    width: 100%;
+}
+#hero{
+    background-image: url(./images/hero_iphone_17_pro__bknyzxfk2agi_large.jpg);
+    height: 590px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.ctn{
+    color: white;
+    margin-top: 30px;
+    text-align: center;
+    height: 50px;    
+}
+h1{
+    font-size: 44px;
+}
+.sub-heading2{
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+.sub-heading{
+    font-size: 28px;
+    padding-bottom: 10px;
+}
+.Learn-more{
+    border-radius: 20px;
+    padding: 11px 31px;
+    font-size: 17px;
+    background-color: #0077ED;
+    color: white;
+    border: none;
+}
+.buy{
+    padding: 11px 20px;
+    border-radius: 30px;
+    background-color:black ;
+    color: #0077ED;
+    border: solid 1px;
+    background: transparent;
+}
+.hero-2{
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(./images/hero_iphone_air__0gxyavihpiqu_large.jpg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+
+}
+.hero-3{
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-image: url(./images/hero_macbook_pro_m5__fjgmapbkxo2u_large.jpg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    margin-top: 10px;
+
+}
+.sub-ctn{
+    text-align: center;
+}
+#third{
+    color: white;
+}
+.sub-heading3{
+    color: white;
+    font-size: 28px;
+    padding-bottom: 10px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    padding-inline: 10px;
+}
+
+.card-1{
+    width: calc(50% - 5px);
+    background-image: url(./images/promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.card-2{
+    width: calc(50% - 5px);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    background-image: url(./images/promo_airpodspro_3__f6xmza7bglei_large.jpg);
+    color: black;
+    text-align: center;
+    padding-top: 30px;;
+}
+.card-3{
+    width: calc(50% - 5px);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    background-image: url(./images/promo_ipad_pro__c529dk533k4m_large.jpg);
+    color: white ;
+    text-align: center;
+    padding-top: 30px;;
+}
+.card-4{
+    width: calc(50% - 5px);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    background-image: url(./images/promo_macbook_pro_m5__gnwzdhijhm6a_large.jpg);
+    color: white;
+    text-align: center;
+    padding-top: 30px;;
+}
+.card-5{
+    width: calc(50% - 5px);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    background-image: url(./images/promo_iphone_tradein__bugw15ka691e_large.jpg);
+    color: black;
+    text-align: center;
+    padding-top: 30px;;
+}
+.card-6{
+    width: calc(50% - 5px);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    background-image: url(./images/promo_apple_card__5cm7draujpey_large.jpg);
+    color:black;
+    text-align: center;
+    padding-top: 30px;;
+}
+.card-2 .watchp{
+    margin-bottom: 10px;
+}
+.extra{
+    margin-top: 50px;
+    height: 200px;
+    background-color: #F5F5F7;
+    width: 100%;
+    text-align: center;
+}
+.Learn-more-sm{
+    border-radius: 20px;
+    padding: 11px 31px;
+    font-size: 13px;
+    background-color: #0077ED;
+    color: white;
+    border: none;
+
+}
+.buy-sm{
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    background-color:black ;
+    color: #0077ED;
+    border: solid 1px;
+    background: transparent;
+}
+.card-1 h1{
+    font-size: 30px
+}
+.card-1 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.card-2 h1{
+    font-size: 30px
+    
+}
+.card-2 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.card-3 h1{
+    font-size: 30px
+}
+.card-3 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.card-4 h1{
+    font-size: 30px
+}
+.card-4 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.card-5 h1{
+    font-size: 30px
+}
+.card-5 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.card-6 h1{
+    font-size: 30px
+}
+.card-6 p{
+    font-size: 21px ;
+    margin-bottom: 10px;
+}
+.extra .extra-ctn{
+    padding: 17px 100px 11px;
+    font-size: 12px;
+    border-bottom: 1px solid #00000029;
+}
+.extra .extra-ctn p{
+    margin-bottom: 10px;
+}
